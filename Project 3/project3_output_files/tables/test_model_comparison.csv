@@ -1,5 +1,0 @@
-Representation,Clusters,Test silhouette,Test ARI vs. categories,Smallest test cluster,Largest test cluster,Mean stability ARI
-Word counts + SVD,9,0.412,0.748,103,874,0.68
-Word counts + SVD,15,0.476,0.796,22,799,0.854
-TF-IDF + LSA,9,0.241,0.55,90,1307,0.396
-TF-IDF + LSA,15,0.333,0.556,71,999,0.564

@@ -1,5 +1,0 @@
-Representation,Clusters,Categories spread across 2+ clusters,Categories spread across 3+ clusters
-Word counts + SVD,9,12,11
-Word counts + SVD,15,12,11
-TF-IDF + LSA,9,12,11
-TF-IDF + LSA,15,12,11

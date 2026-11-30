@@ -1,9 +1,0 @@
-Representation,Clusters,Seed,ARI vs. original initialization
-Word counts + SVD,9,42,0.738
-Word counts + SVD,9,2026,0.623
-Word counts + SVD,15,42,0.811
-Word counts + SVD,15,2026,0.896
-TF-IDF + LSA,9,42,0.483
-TF-IDF + LSA,9,2026,0.31
-TF-IDF + LSA,15,42,0.622
-TF-IDF + LSA,15,2026,0.506

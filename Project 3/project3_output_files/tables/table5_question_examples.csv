@@ -1,0 +1,7 @@
+Agreement,Question,Original category,K-means mapped category,NMF mapped category
+K-means only,What Is Non-Participating Term Life Insurance ?,life-insurance,life-insurance,long-term-care-insurance
+K-means only,Can You Switch Auto Insurance Companies In The Middle Of A Policy ?,auto-insurance,auto-insurance,life-insurance
+NMF only,What Do I Need To Know To Get Homeowners Insurance ?,home-insurance,health-insurance,home-insurance
+NMF only,What Is Tax Qualified Long Term Care Insurance ?,long-term-care-insurance,disability-insurance,long-term-care-insurance
+Neither matches,How Can I Get A Retirement Plan ?,retirement-plans,annuities,annuities
+Neither matches,Can Homeowners Insurance Ask For Copies Of Renters Insurance Of A Tenant ?,home-insurance,renters-insurance,renters-insurance

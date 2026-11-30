@@ -1,0 +1,3 @@
+Method,Groups,Test ARI,Smallest test group,Largest test group
+K-means,9,0.721,42,999
+NMF,9,0.804,186,794

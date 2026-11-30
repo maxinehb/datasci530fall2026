@@ -1,0 +1,5 @@
+Representation,Clusters,Validation silhouette,Calinski–Harabasz,Davies–Bouldin,Smallest validation cluster,Largest validation cluster
+Word counts + SVD,9,0.406,578.478,1.333,116,893
+Word counts + SVD,15,0.46,564.302,1.012,27,811
+TF-IDF + LSA,9,0.241,254.966,1.662,105,1176
+TF-IDF + LSA,15,0.295,273.892,1.244,62,999

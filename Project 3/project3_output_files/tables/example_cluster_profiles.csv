@@ -1,0 +1,13 @@
+Representation,Clusters,Focus category,Cluster,Training questions,Focus category within cluster (%),Frequent words,Representative question
+Word counts + SVD,9,Auto,2,2470,31.7,"insurance, car, homeowners, disability, home, cover",Whose Insurance Covers Damage To Adjoining Units In A Townhome Fire ?
+Word counts + SVD,9,Life,4,2591,99.3,"life, insurance, policy, term, buy, best",Can You Take Out A Loan On Your Life Insurance ?
+Word counts + SVD,9,Medicare,5,1191,99.7,"medicare, cover, pay, covered, advantage, plan",What Is Medicare Skilled Nursing Facility ?
+Word counts + SVD,15,Auto,1,779,99.6,"car, insurance, cover, drive, affect, need",What Insurance Is Necessary For Car Rental ?
+Word counts + SVD,15,Life,5,2347,99.3,"life, insurance, policy, buy, best, good",Can You Take Out A Loan On Your Life Insurance ?
+Word counts + SVD,15,Medicare,2,1012,99.7,"medicare, cover, covered, advantage, plan, insurance",Can Dental Be Claimed On Medicare ?
+TF-IDF + LSA,9,Auto,2,3690,33.7,"insurance, health, car, disability, auto, annuities","I Fractured My Wriest On The Last Day Under One Health Insurance , Started New Insurance The Next Day . Which Insurance Will Coverage Remaining Treatment ?"
+TF-IDF + LSA,9,Life,8,2468,99.2,"life, insurance, policy, term, cash, good",Can You Take Out A Loan On Your Life Insurance ?
+TF-IDF + LSA,9,Medicare,4,1145,99.4,"medicare, pay, cover, covered, advantage, insurance",What Is A Medicare Swing Bed ?
+TF-IDF + LSA,15,Auto,2,740,99.3,"car, insurance, cover, drive, affect, cost",Can I Get Help With Car Insurance ?
+TF-IDF + LSA,15,Life,6,2975,67.8,"insurance, life, home, policy, cover, medigap",Can Nursing Homes Take Whole Life Insurance ?
+TF-IDF + LSA,15,Medicare,1,1141,99.6,"medicare, pay, cover, covered, advantage, insurance",What Is A Medicare Swing Bed ?
